@@ -4,6 +4,8 @@ date: 2026-06-07
 summary: Reviving an abandoned P2P file sharing app turned into a tour of every way WebRTC fails in the real world. Eleven failure modes, with causes and fixes.
 ---
 
+> Note: filament is now [tunlion](https://tunlion.autumated.com) ([github.com/Abdk4Moura/tunlion](https://github.com/Abdk4Moura/tunlion)).
+
 Last year I dug up an abandoned repo from 2024. It was a peer-to-peer file
 sharing app I had built while teaching myself how Flask and React fit
 together, and it had quietly rotted. I decided to revive it properly. The

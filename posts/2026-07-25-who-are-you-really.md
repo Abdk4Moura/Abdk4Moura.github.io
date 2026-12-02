@@ -4,6 +4,8 @@ date: 2026-07-25
 summary: The data-plane post got a secure pipe between two machines. This one answers the harder question sitting underneath it: whose machines, which one, and is it still them next week. Public keys, signatures, and certificates from the ground up, how a person can be a set of devices with no login and no server, and the scary part nobody in this space has cleanly solved, what happens when you lose the key that is you.
 ---
 
+> Note: filament is now [tunlion](https://tunlion.autumated.com) ([github.com/Abdk4Moura/tunlion](https://github.com/Abdk4Moura/tunlion)).
+
 The [last post](post.html?post=2026-07-25-the-data-plane-underneath.md) got a
 secure pipe between two machines and carefully stepped around the harder question
 sitting right underneath it. The moment the bytes arrive, something has to answer:
