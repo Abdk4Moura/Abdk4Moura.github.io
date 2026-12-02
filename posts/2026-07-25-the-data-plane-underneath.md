@@ -4,6 +4,8 @@ date: 2026-07-25
 summary: Filament's VPN layer moves every packet as a QUIC datagram in a userspace process, one packet at a time, on one core, roughly an order of magnitude slower than kernel WireGuard doing the identical job. Understanding why meant going back to before sockets exist and building forward through UDP, TCP, TLS, QUIC, and WebRTC, to find the one box WireGuard was built to fill exactly, and the one it was never meant to.
 ---
 
+> Note: filament is now [tunlion](https://tunlion.autumated.com) ([github.com/Abdk4Moura/tunlion](https://github.com/Abdk4Moura/tunlion)).
+
 It starts with a gap I could not explain away. Filament moves a machine's IP
 packets to another machine by wrapping each one in an encrypted QUIC
 datagram, in a userspace process, one packet at a time, on a single core.

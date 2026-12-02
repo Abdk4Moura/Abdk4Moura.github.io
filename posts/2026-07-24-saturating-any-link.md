@@ -4,6 +4,8 @@ date: 2026-07-24
 summary: A transfer that should have been fast was not. Chasing why led through a mislabeled transport, a 15x fix, a multi-connection dead end, a hidden cloud policer that throttles UDP, and finally a generalisation: pick the transport with a no-regret learner and you can prove you converge on the best the link can give.
 ---
 
+> Note: filament is now [tunlion](https://tunlion.autumated.com) ([github.com/Abdk4Moura/tunlion](https://github.com/Abdk4Moura/tunlion)).
+
 The [last post](post.html?post=webrtc-file-transfer-failures.md) was about making
 Filament transfers *reliable*. This one is about making them *fast*, and it turned
 into a longer road than I expected, because "fast" is not a property of the code.
